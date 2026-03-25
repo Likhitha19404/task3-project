@@ -1,1 +1,2 @@
-print("Hello")
+print("This is script1")
+print("Updated in branch2")

@@ -1,1 +1,6 @@
-class File3 {}
+class File3 {
+    public static void main(String[] args) {
+        System.out.println("File3 execution");
+        System.out.println("Changes added in branch1");
+    }
+}

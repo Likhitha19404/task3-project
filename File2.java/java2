@@ -1,1 +1,6 @@
-class File2 {}
+class File2 {
+    public static void main(String[] args) {
+        System.out.println("Java file 2 working");
+        System.out.println("Branch1 modification done");
+    }
+}

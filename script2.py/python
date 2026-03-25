@@ -1,1 +1,2 @@
-print("Hello hi")
+print("Python script2 running")
+print("Changes made in branch2")
